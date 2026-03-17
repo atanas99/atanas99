@@ -20,3 +20,4 @@ Tools
 Linux • Git • Docker • AWS
 
 ---
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=DEINUSERNAME&show_icons=true)
