@@ -1,7 +1,7 @@
 # Hi, I'm Atanas 👋
 
 💻 Computer Science Student in Berlin  
-⚙️ Backend Developer (Java / Spring Boot)
+⚙️ Fullstack Developer (Java / Spring Boot, Rect, JS/TS)
 
 ---
 
